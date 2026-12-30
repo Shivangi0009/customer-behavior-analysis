@@ -26,27 +26,49 @@ I dropped promo_code_used because it matched discount_applied in every row.
 
 ## Questions I answered with PostgreSQL
 Q1. Revenue from male vs. female customers?
+
     Male $157,890, Female $75,191
+    
 Q2. How many discount users still spent at or above the average?
+
     839 customers
+    
 Q3. Top 5 products by average review rating?
+
     Gloves, Sandals, Boots, Hat, Skirt
+    
 Q4. Average purchase: Standard vs. Express shipping?
+
     Standard $58.46, Express $60.48
+    
 Q5. Do subscribers spend more?
+
     No. $59.49 vs. $59.87 for non-subscribers
+    
 Q6. Top 5 products by share of purchases with a discount?
+
     Hat, Sneakers, Coat, Sweater, Pants
+    
 Q7. New, Returning and Loyal customers?
+
     New 83, Returning 701, Loyal 3,116
+    
 Q8. Top 3 products in each category?
+
     Accessories: Jewelry, Sunglasses, Belt. 
+    
     Clothing: Blouse, Pants, Shirt. 
+    
     Footwear: Sandals, Shoes, Sneakers. 
+    
     Outerwear: Jacket, Coat (only two products)
+    
 Q9. Are repeat buyers (more than 5 previous purchases) more likely to subscribe?
+
     Slightly: 27.6% vs. 22.4%
+    
 Q10.Revenue by age group?
+
     Young Adult $62,143, Middle-aged $59,197, Adult $55,978, Senior $55,763
 
 ## What I found
