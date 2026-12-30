@@ -21,7 +21,8 @@ Power BI: building an interactive dashboard
 1. Cleaned the data in Python. I filled 37 missing review ratings with the median rating of each category, 
 converted column names to snake_case, and added two columns: age_group (age quartiles) and purchase_frequency_days.
 I dropped promo_code_used because it matched discount_applied in every row.
-2. Analysed it in PostgreSQL. I loaded the cleaned data into a database and wrote queries for 10 business questions.3.Built a dashboard in Power BI with filters for subscription status, gender, category and shipping type.
+2. Analysed it in PostgreSQL. I loaded the cleaned data into a database and wrote queries for 10 business questions.
+3. Built a dashboard in Power BI with filters for subscription status, gender, category and shipping type.
 
 ## Questions I answered with PostgreSQL
 Q1. Revenue from male vs. female customers?
