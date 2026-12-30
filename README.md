@@ -99,10 +99,15 @@ Don't focus on only one age group. All four spend at a similar level.
 
 ## Files in this repository
 CustomerShoppingBehaviour.ipynb: data cleaning and loading into PostgreSQL
+
 customer_shopping_behavior.csv: raw data
+
 Customer_Behavior_queries.sql: SQL queries
+
 Customer_Behavior_Dashboard.pbix: Power BI dashboard
+
 dashboard.png: dashboard screenshot
+
 Customer_Shopping_Behavior_Analysis.pdf: full project report
 
 ## What I learned
